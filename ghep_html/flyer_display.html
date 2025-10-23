@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyer Anti-Drug - 3 Mặt</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .a4-container {
+            width: 297mm;
+            height: 210mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: row;
+            overflow: hidden;
+        }
+
+        .image-section {
+            flex: 1;
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .image-section:nth-child(1) {
+            background-image: url('output.webp');
+        }
+
+        .image-section:nth-child(2) {
+            background-image: url('output (1).webp');
+        }
+
+        .image-section:nth-child(3) {
+            background-image: url('output (2).webp');
+        }
+
+        .content-overlay {
+            text-align: center;
+            padding: 15px;
+            background: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .top-content {
+            height: 33.33%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .bottom-content {
+            height: 33.33%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .middle-space {
+            height: 33.33%;
+        }
+
+        .main-title {
+            font-size: 2.2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            margin-bottom: 12px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .description {
+            font-size: 0.95em;
+            line-height: 1.5;
+            max-width: 85%;
+            margin: 0 auto;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .section-title {
+            font-size: 1.6em;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .contact-info {
+            background: rgba(0,0,0,0.7);
+            color: #ffffff;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+        }
+
+        .policy-info {
+            background: rgba(0,0,0,0.7);
+            color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            text-align: left;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+        }
+
+        .hotline {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #ff6666;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .download-btn {
+            background: linear-gradient(45deg, #ff4444, #ff6666);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 15px auto;
+            display: block;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .download-btn:hover {
+            background: linear-gradient(45deg, #ff6666, #ff8888);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+        }
+
+        .download-btn:active {
+            transform: translateY(0);
+        }
+
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .a4-container {
+                box-shadow: none;
+                width: 100%;
+                height: 100vh;
+            }
+            
+            .download-btn {
+                display: none;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .a4-container {
+                width: 100%;
+                height: auto;
+                min-height: 50vh;
+                flex-direction: column;
+            }
+            
+            .main-title {
+                font-size: 1.8em;
+            }
+            
+            .section-title {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="a4-container">
+        <!-- Mặt 1: Bìa trước -->
+        <div class="image-section">
+            <div class="content-overlay">
+                <div class="top-content">
+                    <h1 class="main-title">MỘT LẦN THỬ<br>MỘT ĐỜI "LỖI"</h1>
+                    <p class="subtitle">ĐỪNG ĐỂ CHẤT KÍCH THÍCH 'LỖI' CUỘC ĐỜI BẠN</p>
+                </div>
+                <div class="middle-space"></div>
+                <div class="bottom-content">
+                </div>
+            </div>
+        </div>
+
+        <!-- Mặt 2: Thông tin liên hệ và chính sách -->
+        <div class="image-section">
+            <div class="content-overlay">
+                <div class="top-content">
+                    <h2 class="section-title">"RESET" CUỘC ĐỜI BẠN</h2>
+                    
+                    <!-- Thông tin chính sách -->
+                    <div class="policy-info">
+                        <h3 style="color: #ffcc00; font-size: 1.1em; margin-bottom: 10px;">CHÍNH SÁCH HỖ TRỢ CAI NGHIỆN</h3>
+                        <div style="font-size: 0.9em; line-height: 1.4; margin-bottom: 15px;">
+                            <p><strong>Quyết định 1565/QĐ-BCA (08/3/2025):</strong></p>
+                            <p>• Quy trình chuẩn bị tái hòa nhập cộng đồng</p>
+                            <p>• Câu lạc bộ "Can thiệp sớm, dự phòng nghiện"</p>
+                            <p>• Câu lạc bộ nhân ái, Tổ công tác cai nghiện</p>
+                            <p>• Điểm tư vấn (ĐTV) cộng đồng</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="middle-space"></div>
+                <div class="bottom-content">
+                    <div class="contact-info">
+                        <div class="hotline">ĐIỆN THOẠI TƯ VẤN: 08.38999845</div>
+                        <p><strong>TƯ VẤN CAI NGHIỆN MA TÚY</strong></p>
+                        <p><strong>Đường dây nóng: (TP. Hồ Chí Minh)</strong></p>
+                        <p>Chi cục phòng chống tệ nạn xã hội TP. HCM</p>
+                        <p>24/7 - Miễn phí - Bảo mật</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mặt 3: Sự đón nhận của xã hội -->
+        <div class="image-section">
+            <div class="content-overlay">
+                <div class="top-content">
+                    <h2 class="section-title">SỰ DỪNG LẠI LÀ CƠ HỘI MỞ RA CUỘC ĐỜI MỚI</h2>
+                </div>
+                <div class="middle-space"></div>
+                <div class="bottom-content">
+                    <div class="description">
+                        <p><strong>Xã hội luôn sẵn sàng đón nhận bạn:</strong></p>
+                        <p>• Gia đình sẽ tha thứ và yêu thương</p>
+                        <p>• Bạn bè sẽ hỗ trợ và động viên</p>
+
+                        
+                        <p><strong>Mỗi ngày mới là một cơ hội:</strong></p>
+                        <p>• Học tập và phát triển bản thân</p>
+                        <p>• Xây dựng tương lai tươi sáng</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

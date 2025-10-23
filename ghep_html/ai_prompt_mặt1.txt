@@ -1,0 +1,50 @@
+# PROMPT CHO AI TẠO ẢNH NỀN MẶT 1 - FLYER ANTI-DRUG
+
+## CONCEPT CHÍNH:
+Tạo hình ảnh nền cho mặt bìa của flyer anti-drug với chủ đề "ĐỪNG ĐỂ CHẤT KÍCH THÍCH 'LỖI' CUỘC ĐỜI BẠN" - sử dụng ẩn dụ công nghệ "glitch" để thể hiện sự hủy hoại của chất kích thích.
+
+## PROMPT CHI TIẾT:
+
+**A4 Portrait Background Image for Anti-Drug Flyer Cover:**
+
+Create a stunning, cinematic, photorealistic image of a beautiful Vietnamese young couple (aged 18-25) laughing joyfully on a pristine beach in Ha Long Bay, Vietnam. The scene should be vibrant and full of life - crystal clear turquoise water, golden sand, dramatic limestone karsts in the background, warm golden hour sunlight creating perfect lighting. The couple should be genuinely happy, holding hands, with genuine smiles and bright eyes. The overall mood should be pure happiness, hope, and the beauty of life.
+
+**CRITICAL GLITCH EFFECT:** Starting from the right edge of the image, gradually introduce subtle digital corruption effects - pixelation, chromatic aberration, color distortion, and digital noise. The glitch should be subtle at first but become more pronounced towards the right side, as if the beautiful moment is being corrupted by a digital virus. The left side should remain pristine and beautiful, while the right side shows the "error" spreading.
+
+**Technical Specifications:**
+- Aspect ratio: 2:3 (portrait orientation for A4)
+- High resolution: 2480x3508 pixels (A4 at 300 DPI)
+- Style: Photorealistic, cinematic, professional photography quality
+- Color palette: Warm, vibrant colors with subtle cool glitch effects
+- Composition: Rule of thirds, couple positioned slightly left of center
+- Lighting: Golden hour, soft natural lighting with dramatic shadows
+
+**Mood and Message:**
+The image should convey the contrast between the beauty and purity of life (left side) versus the corruption and destruction caused by drugs (right side glitch effect). It should be emotionally powerful - making viewers feel the loss of something precious being destroyed.
+
+**Avoid:**
+- Overtly scary or disturbing imagery
+- Traditional drug-related symbols (syringes, skulls, etc.)
+- Overly dramatic or theatrical poses
+- Unrealistic or cartoonish effects
+
+**Keywords for AI:**
+photorealistic, cinematic, Vietnamese couple, Ha Long Bay, beach, happiness, joy, golden hour, digital glitch, pixelation, chromatic aberration, corruption, error, virus, contrast, beautiful life, destruction, hope, warning, subtle, professional photography, high resolution, A4 portrait
+
+---
+
+## HƯỚNG DẪN SỬ DỤNG:
+
+1. **Cho Midjourney:** Sử dụng prompt trên với các parameters: --ar 2:3 --v 6.0 --style raw --quality 2
+
+2. **Cho DALL-E 3:** Sử dụng prompt trên với yêu cầu "high resolution, professional photography quality"
+
+3. **Cho Stable Diffusion:** Thêm các negative prompts: "cartoon, anime, low quality, blurry, distorted faces, scary, horror"
+
+## MỤC ĐÍCH:
+Ảnh này sẽ được sử dụng làm nền cho mặt bìa flyer, với text overlay bao gồm:
+- Tiêu đề chính: "MỘT LẦN THỬ. MỘT ĐỜI 'LỖI'"
+- Slogan: "ĐỪNG ĐỂ CHẤT KÍCH THÍCH 'LỖI' CUỘC ĐỜI BẠN"
+- Thông tin liên hệ và logo
+
+Ảnh sẽ tạo ra tác động thị giác mạnh mẽ, thu hút sự chú ý và truyền tải thông điệp một cách hiện đại, sáng tạo.
